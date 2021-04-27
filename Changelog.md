@@ -1,5 +1,9 @@
+## 19th April 2021
+🎉 **New endpoint available in Production** - [v1.0 Documentation](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-assessment-biss-api/1.0)<br>
+* Retrieve a Foreign Property Business Income Source Summary (BISS)
+
 ## 12th March 2021
-**🎉 **New API Version - `v2.0` endpoints available in Sandbox** - [v2.0 Documentation](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-assessment-biss-api/2.0)<br>
+🎉 **New endpoint available in Sandbox** - [v1.0 Documentation](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-assessment-biss-api/1.0)<br>
 * Retrieve a Foreign Property Business Income Source Summary (BISS)
 
 ## 30th January 2020
